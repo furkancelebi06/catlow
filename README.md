@@ -53,8 +53,6 @@ Download the latest version from the [**Releases**](https://github.com/furkancel
 
 #### Windows
 
-> The Windows installer is coming soon. Until then you can [build from source](#build-from-source).
-
 1. Download `Catlow_x.y.z_x64-setup.exe` (or the `.msi` installer).
 2. Run it. Because the app is not code-signed yet, Windows SmartScreen may warn you: click **More info → Run anyway**.
 3. Catlow starts after installation and appears in the system tray (bottom-right, next to the clock).
@@ -145,8 +143,6 @@ En son sürümü [**Releases**](https://github.com/furkancelebi06/catlow/release
    ```
 
 #### Windows
-
-> Windows kurulum dosyası yakında geliyor. O zamana kadar [kaynak koddan derleyebilirsiniz](#kaynak-koddan-derleme).
 
 1. `Catlow_x.y.z_x64-setup.exe` dosyasını (ya da `.msi` kurulum dosyasını) indirin.
 2. Çalıştırın. Uygulama henüz imzalı olmadığı için Windows SmartScreen uyarı verebilir: **Ek bilgi → Yine de çalıştır**'a tıklayın.
