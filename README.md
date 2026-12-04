@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/furkancelebi06/catlow/releases"><img src="https://img.shields.io/github/downloads/furkancelebi06/catlow/total?label=downloads&color=ff8cc6" alt="Downloads"></a>
+</p>
+
+<p align="center">
   <a href="#english">English</a> · <a href="#türkçe">Türkçe</a>
 </p>
 
