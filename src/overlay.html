@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Catlow</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; user-select: none; -webkit-user-select: none; }
+    canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; }
+    body.grab { cursor: grab; }
+    body.grabbing { cursor: grabbing; }
+    .menu {
+      position: fixed; display: flex; gap: 4px; padding: 5px;
+      background: rgba(255, 253, 249, 0.97); border-radius: 14px;
+      box-shadow: 0 6px 24px rgba(40, 25, 10, 0.25), 0 0 0 1px rgba(80, 60, 40, 0.12);
+      font: 600 13px ui-rounded, -apple-system, "Segoe UI", system-ui, sans-serif; color: #2b2420;
+      transform: translate(-50%, -100%); white-space: nowrap;
+    }
+    .menu[hidden] { display: none; }
+    .menu .title { align-self: center; padding: 0 6px 0 4px; color: #887c72; font-weight: 700; }
+    .menu button {
+      border: 0; background: transparent; font: inherit; color: inherit; cursor: pointer;
+      padding: 7px 10px; border-radius: 10px;
+    }
+    .menu button:hover { background: #f1e9df; }
+    .menu button.on { background: #2b2420; color: #fff; }
+  </style>
+</head>
+<body>
+  <canvas id="sky"></canvas>
+  <div id="menu" class="menu" hidden>
+    <span class="title" id="menuName"></span>
+    <button data-act="sit">🐱 Otursun</button>
+    <button data-act="sleep">😴 Uyusun</button>
+    <button data-act="free">🐾 Serbest bırak</button>
+  </div>
+  <script src="art/breeds.js"></script>
+  <script src="art/cartoon.js"></script>
+  <script src="store.js"></script>
+  <script src="overlay.js"></script>
+</body>
+</html>

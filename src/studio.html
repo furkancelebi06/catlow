@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catlow — Kedi Atölyesi</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <aside class="side">
+    <div class="brand"><span class="logo">🐾</span> catlow</div>
+    <div class="side-title">Kedilerim</div>
+    <ul id="catList" class="cat-list"></ul>
+    <div class="side-actions">
+      <button id="addCat" class="btn primary">+ Kedi ekle</button>
+      <button id="randCat" class="btn ghost" title="Rastgele bir kedi ekle">🎲 Sürpriz kedi</button>
+    </div>
+  </aside>
+
+  <main class="stage-wrap">
+    <header class="stage-head">
+      <div>
+        <input id="name" class="name-input" maxlength="20" spellcheck="false" aria-label="Kedinin adı">
+        <div id="breedLine" class="breed-line"></div>
+      </div>
+      <div class="pose-tabs" id="poseTabs">
+        <button data-pose="auto" class="on">Canlı</button>
+        <button data-pose="walk">Yürüyor</button>
+        <button data-pose="sit">Oturuyor</button>
+        <button data-pose="sleep">Uyuyor</button>
+      </div>
+    </header>
+    <canvas id="stage"></canvas>
+    <footer class="stage-foot">
+      <button id="delCat" class="btn danger-ghost">Bu kediyi sil</button>
+      <span class="hint">Değişiklikler otomatik kaydedilir.</span>
+    </footer>
+  </main>
+
+  <section class="panel">
+    <div class="group">
+      <h3>Masaüstünde</h3>
+      <div class="seg" id="pin"></div>
+      <p class="note" id="pinNote"></p>
+    </div>
+
+    <div class="group">
+      <h3>Cins</h3>
+      <div id="breeds" class="breed-grid"></div>
+    </div>
+
+    <div class="group">
+      <h3>Desen</h3>
+      <div class="seg" id="coat"></div>
+    </div>
+
+    <div class="group">
+      <h3>Renkler</h3>
+      <div class="colors">
+        <label class="color"><input type="color" id="base"><span>Ana renk</span></label>
+        <label class="color"><input type="color" id="light"><span>Göğüs &amp; pati</span></label>
+        <label class="color" id="patternWrap"><input type="color" id="pattern"><span>Desen</span></label>
+        <label class="color" id="pattern2Wrap"><input type="color" id="pattern2"><span>2. desen</span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Gözler</h3>
+      <div class="colors">
+        <label class="color"><input type="color" id="eyeL"><span>Sol göz</span></label>
+        <label class="color"><input type="color" id="eyeR"><span>Sağ göz</span></label>
+        <label class="check"><input type="checkbox" id="eyeSame"> İki göz aynı renk</label>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Kulaklar</h3>
+      <div class="seg" id="ears"></div>
+    </div>
+
+    <div class="group">
+      <h3>Tüy</h3>
+      <div class="seg" id="fur"></div>
+    </div>
+
+    <div class="group">
+      <h3>Vücut</h3>
+      <label class="range"><span>Dolgunluk</span><input type="range" id="chonk" min="0.85" max="1.3" step="0.01"></label>
+      <label class="range"><span>Boyut</span><input type="range" id="size" min="0.7" max="1.5" step="0.01"></label>
+    </div>
+
+    <div class="group">
+      <h3>Karakter</h3>
+      <div class="seg" id="character"></div>
+      <p class="note" id="charNote"></p>
+    </div>
+  </section>
+
+  <script src="art/breeds.js"></script>
+  <script src="art/cartoon.js"></script>
+  <script src="store.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>

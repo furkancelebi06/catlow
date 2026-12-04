@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Catlow",
+  "version": "0.1.0",
+  "identifier": "com.catlow.app",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "studio",
+        "title": "Catlow — Kedi Atölyesi",
+        "url": "studio.html",
+        "width": 1240,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 620
+      }
+    ],
+    "security": {
+      "csp": null
+    },
+    "macOSPrivateApi": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "publisher": "Furkan Çelebi",
+    "category": "Entertainment",
+    "shortDescription": "Cartoon cats that live on your desktop",
+    "longDescription": "Catlow puts cartoon cats on your desktop. They walk along the Dock or taskbar, climb onto your windows with a little ladder, and nap in the corners. Pick a breed and customize every cat.",
+    "copyright": "© 2026 Furkan Çelebi"
+  }
+}
